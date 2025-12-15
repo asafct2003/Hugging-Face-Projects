@@ -1,0 +1,115 @@
+:root {
+    --hf-yellow: #FFD21E;
+    --hf-dark-gray: #1F2937;
+    --hf-light-gray: #F9FAFB;
+    --hf-border: #E5E7EB;
+    --hf-text: #374151;
+    --hf-blue: #2563EB;
+}
+
+body {
+    font-family: 'Source Sans Pro', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--hf-light-gray);
+    color: var(--hf-text);
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid var(--hf-border);
+}
+
+h1 {
+    text-align: center;
+    color: var(--hf-dark-gray);
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--hf-dark-gray);
+}
+
+input, select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--hf-border);
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fff;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--hf-blue);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    margin-top: 2rem;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--hf-dark-gray);
+    color: white;
+    font-weight: 600;
+    font-size: 1.125rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: black;
+}
+
+.result {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #FEFCE8; /* Light yellow */
+    border: 1px solid var(--hf-yellow);
+    border-radius: 8px;
+    color: #854D0E;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+/* Hugging Face Header Strip */
+.hf-header {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: white;
+    border-bottom: 1px solid var(--hf-border);
+    margin-bottom: 20px;
+}
+
+.hf-logo {
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+
+.hf-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--hf-dark-gray);
+}
